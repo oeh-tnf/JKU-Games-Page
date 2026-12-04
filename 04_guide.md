@@ -40,18 +40,20 @@ Coffee is not for you, but you could still use a boost?<br>
 <em>Red Bull Power Hour</em> at 8pm.
 -->
 
-#### Pizza
+#### Pizza & More
 Periodically, we will also organize a Pizza delivery call to <a href="https://www.pizzeriaaustro.at/" target="_blank">Pizzeria Austro</a> 
-with special conditions.
+and <a href="https://www.greatlinz.at/" target="_blank">GReat</a with special conditions.
 You will be informed about when the next order takes place at the event, we currently plan on placing orders at around 
 these times: <br>
-* FR, 18:00
-* FR, 19:30
-* FR, 20:50
-* SA, 12:00
-* SA, 18:00
-* SA, 19:30
-* SA, 20:50
+* FR, 18:00 - Pizza and Greek
+* FR, 19:30 - Pizza and Greek
+* FR, 20:50 - Pizza and Greek
+* SA, 02:00 - Greek
+* SA, 12:00 - Pizza and Greek
+* SA, 18:00 - Pizza and Greek
+* SA, 19:30 - Pizza and Greek
+* SA, 20:50 - Pizza and Greek
+* SU, 02:00 - Greek
 
 Please keep in mind that these pizza orders usually take about an hour to arrive.
 Note that this is just an approximate schedule subject to change. Check out the Pizza-Channel on 
