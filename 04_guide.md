@@ -42,7 +42,7 @@ Coffee is not for you, but you could still use a boost?<br>
 
 #### Pizza & More
 Periodically, we will also organize a Pizza delivery call to <a href="https://www.pizzeriaaustro.at/" target="_blank">Pizzeria Austro</a> 
-and <a href="https://www.greatlinz.at/" target="_blank">GReat</a with special conditions.
+and <a href="https://www.greatlinz.at/" target="_blank">GReat</a> with special conditions.
 You will be informed about when the next order takes place at the event, we currently plan on placing orders at around 
 these times: <br>
 * FR, 18:00 - Pizza and Greek
