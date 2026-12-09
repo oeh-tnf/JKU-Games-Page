@@ -193,14 +193,4 @@ first and second floor of the Kepler Building:
 | Duration         | 6h|
 | Characters       | am Tisch erstellt|
 
-| Adventure        | The Bandits of N-sky Uyezd|
-|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Language         | Russian|
-| Game-Master      | Sasha [.off.]|
-| Rules            | Savage Worlds|
-| Suitable for     | Newbies welcome! Rules will be explained at the table.|
-| Description      | In faraway N-sky Uyezd, life goes on as it always has: peasants till their fields, noblemen manage their estates, and old veterans polish their muskets with bricks. But now merchants are being robbed and travelers murdered. An envoy of His Excellency the Governor has hired you for a seemingly simple job: find the bandits' lair and bring them to justice. For a handsome reward, naturally!<br><br>Play a group of disreputable mercenaries in a fantasy world inspired by Nikolai Gogol's Dead Souls, with a touch of magic. Before confronting a deadly gang of bandits, you'll have to survive provincial society. Expect eccentric characters and a mostly lighthearted adventure with some very real dangers. |
-| Trigger Warnings | death and violence|
-| Players          | 5|
-| Duration         | 5h|
-| Characters       | provided by GM - vom GM mitgebracht|
+**Note: The adventure "The Bandits of N-sky Uyezd" has been canceled.**
